@@ -7,3 +7,7 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+for i in 1..10
+  Kitten.create(name: "gatinho#{i}", age: i, cuteness: "vitaoisgod#{i}", softness: "vitin#{i}")
+end
